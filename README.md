@@ -2,7 +2,7 @@
 
 I do **Engineering** @UWaterloo 
 
-Exploring **LLM-native advertising** and **deterministic systems**
+Currently exploring **LLM-native advertising** and **deterministic systems**
 
 - 🛠️ Engineering @Rundoo (w27)
 - 🛍️ Prev. SWE @Shopify - [@chrisjackson-shopify](https://github.com/chrisjackson-shopify)
