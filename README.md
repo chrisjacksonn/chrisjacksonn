@@ -1,5 +1,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/name-dark.svg"><img src="assets/name-light.svg" alt="Chris Jackson" height="64"></picture>
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/garden-dark.gif"><img src="assets/garden-light.gif" alt="Pixel art of Chris juggling a soccer ball in a Japanese garden" width="100%"></picture>
+
 **Engineering** @UWaterloo
 
 Building **LLM-native advertising** and **deterministic systems**
