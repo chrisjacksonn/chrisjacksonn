@@ -4,7 +4,7 @@
 
 **Engineering** @UWaterloo
 
-Building **LLM-native advertising** and **deterministic systems**
+Currently building **LLM-native advertising** and the **deterministic systems** around it
 
 - Engineering @Rundoo (w27)
 - Prev. SWE @Shopify - [@chrisjackson-shopify](https://github.com/chrisjackson-shopify)
